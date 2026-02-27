@@ -1,7 +1,7 @@
 <div align="center" width="50">
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="60%"/> 
-<br>
+<!-- <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="60%"/>  -->
+<!-- <br> -->
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="40%"/><br> 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
