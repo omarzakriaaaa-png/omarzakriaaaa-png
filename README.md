@@ -1,52 +1,99 @@
-<div align="center" width="50">
+<div align="center" width="100%">
 
-<!-- <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="60%"/>  -->
-<!-- <br> -->
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="60%"/><br> 
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" height="360px"/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
+<h1>Hi 👋 I'm Omar Khaled</h1>
+<h3>Frontend Developer | React Enthusiast | UI Lover</h3>
 
-[![LinkedIn](https://img.shields.io/badge/Omar%20Khaled-0077B5?style=flat&logo=linkedin&logoColor=white)](ضع_لينكدإن_هنا)
-[![GitHub](https://img.shields.io/badge/OmarKhaled-181717?style=flat&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+<p>
+Building modern, scalable and pixel-perfect web experiences.  
+I turn complex ideas into clean, interactive and high-performance interfaces.
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=orange&label=PROFILE+VIEWS"/>
 
 </div>
 
-<hr>
+---
 
-# 👋 Hi, I'm Omar Khaled  
+## 🚀 About Me
 
-## 🚀 Front-End Developer  
-
-💻 Passionate about building responsive, scalable and user-friendly web applications.  
-🎯 Focused on clean code, performance, and modern UI/UX.  
-🔥 Always learning new technologies and improving my craft.  
+- 💻 Frontend Developer passionate about building responsive & interactive web apps  
+- ⚛️ Specialized in **React.js & Modern JavaScript**  
+- 🎨 I care about clean UI & smooth UX  
+- 📚 Currently improving my skills in **Next.js & TypeScript**  
+- 💬 Ask me about **Frontend, Performance, UI Design**  
+- ⚡ Fun fact: Turning coffee ☕ into clean code daily  
 
 ---
 
-## 🚀 Tech Stack  
+## 🧠 What Makes Me Different
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=flat&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+✨ I don’t just write code — I craft experiences.  
+⚡ Performance and optimization always come first.  
+🎯 Clean architecture & scalable structure is my priority.  
+📱 Every project is fully responsive & production-ready.  
 
 ---
 
-```javascript
-// About Me
+## 🛠 Tech Stack
 
-const omar = {
-  role: "Front-End Developer",
-  code: ["JavaScript", "TypeScript"],
-  frameworks: ["React", "Next.js"],
-  styling: ["CSS3", "Tailwind", "Bootstrap"],
-  tools: ["Git", "GitHub", "Figma"],
-  focus: "Building clean, scalable & responsive web apps"
+### 👨‍💻 Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript)
+![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react)
+![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0F172A?style=for-the-badge&logo=tailwind-css)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-000000?style=for-the-badge&logo=bootstrap)
+
+---
+
+### 🛠 Tools
+![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visual-studio-code)
+![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="48%"/>
+
+</div>
+
+---
+
+## 🔥 Featured Strengths
+
+- ⚡ Fast Load Time Optimization  
+- 🎨 Pixel Perfect UI Implementation  
+- 🧠 Component Reusability & Clean Structure  
+- 🚀 Production-Ready Code  
+
+---
+
+## 🔗 Connect With Me
+
+- 💼 LinkedIn: [Add Your Link]  
+- 🌍 Portfolio: [Add Your Portfolio]  
+- 📧 Email: your@email.com  
+
+---
+
+### 💡 Code Philosophy
+
+```js
+const developer = {
+  name: "Omar Khaled",
+  role: "Frontend Developer",
+  loves: ["React", "Clean Code", "UI/UX"],
+  goal: "Build scalable & high performance web apps",
+  mindset: "Consistency beats motivation."
 };
