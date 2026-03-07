@@ -81,9 +81,9 @@ I turn complex ideas into clean, interactive and high-performance interfaces.
 
 ## 🔗 Connect With Me
 
-- 💼 LinkedIn: [Add Your Link]  
+- 💼 LinkedIn: (https://www.linkedin.com/in/omarr-khaled11)
 - 🌍 Portfolio: [Add Your Portfolio]  
-- 📧 Email: your@email.com  
+- 📧 Email:omarzakriaaaa@gmail.com 
 
 ---
 
