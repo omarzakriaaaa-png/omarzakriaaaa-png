@@ -82,7 +82,7 @@ I turn complex ideas into clean, interactive and high-performance interfaces.
 ## 🔗 Connect With Me
 
 - 💼 LinkedIn: (https://www.linkedin.com/in/omarr-khaled11)
-- 🌍 Portfolio: [Add Your Portfolio]  
+- 🌍 Portfolio: [https://omarr-khaled.netlify.app]  
 - 📧 Email:omarzakriaaaa@gmail.com 
 
 ---
